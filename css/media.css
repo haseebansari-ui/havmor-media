@@ -765,6 +765,10 @@
         height: 360px;
     }
 
+    .dashboard-visual-container{
+        display: none;
+    }
+
 }
 
 @media screen and (max-width: 579px){
