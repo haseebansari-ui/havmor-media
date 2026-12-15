@@ -769,6 +769,11 @@
         display: none;
     }
 
+    .sticky-card{
+        top: 20px;
+        padding: 15px 30px;
+    }
+
 }
 
 @media screen and (max-width: 579px){
