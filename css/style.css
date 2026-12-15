@@ -4516,7 +4516,8 @@ background-size:
 }
 
 .prdt-card-badge{
-    background: rgba(235, 235, 235, 0.62);
+    /* background: rgba(235, 235, 235, 0.62); */
+    background: #fff;
     border: 1px solid #ebebeb;
     padding: 5px 15px;
     border-radius: 5px;
@@ -4686,6 +4687,7 @@ background-size:
     padding: 30px 25px;
     border: 1px solid #ebebeb;
     border-radius: 1rem;
+    height: 380px;
 }
 
 .product-sub-list-card ul{
@@ -4723,10 +4725,10 @@ background-size:
     transition: var(--transition);
 }
 
-.product-card-bg:hover{
+/* .product-card-bg:hover{
     box-shadow: rgba(0, 0, 0, 0.1) 0px 0px 20px;;
     border: 1px solid #800080;
-}
+} */
 
 .product-dash-board-card{
     border: 1px solid #ebebeb;
@@ -4804,7 +4806,7 @@ background-size:
     width: 210px;
     margin: 0 auto;
     padding: 24px 5px;
-    border: 1px solid #ebebeb;
+    border: 1px solid var(--primary);
     border-radius: 1rem;
     margin-bottom: 1rem;
 }
@@ -4825,13 +4827,116 @@ background-size:
 }
 
 .prdt-width-card3{
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    position: relative;
+    width: 100%;
+    height: 380px;
+    overflow: hidden;
+    border-radius: 1rem;
+    border: 1px solid transparent;
+    box-shadow: 0 0 20px transparent;
+    transition: all 0.4s ease;
+    box-sizing: border-box;
+    background: url("../img/ins-path-bg.png");
+    background-position: 0% 0%;
+    background-repeat: no-repeat;
 }
 
-.prdt-width-card3 .product-list-card{
+.prdt-width-card3:hover .pd-list-position-absolute {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* .prdt-width-card3 .product-list-card{
     width: 600px;
+} */
+
+.pd-list-main {
+    position: relative;
+    width: 100%;
+    height: 380px;
+    overflow: hidden;
+    border-radius: 1rem;
+    border: 1px solid transparent;
+    box-shadow: 0 0 20px transparent;
+    transition: all 0.4s ease;
+    box-sizing: border-box;
+    /* background: url("../img/adstatix-bg.png"); */
+    background-position: 0% 0%;
+    background-repeat: no-repeat;
+}
+
+/* Hover Border and Shadow */
+
+.pd-list-main:hover {
+    border-color: #800080;
+    box-shadow: 0 0 20px rgba(128, 0, 128, 0.15);
+}
+
+
+/* =========================
+   Background Image
+========================= */
+
+.pd-list-adstatix-img {
+    width: 100%;
+    height: 100%;
+}
+
+.pd-list-adstatix-img img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 1rem;
+}
+
+
+/* =========================
+   Hover Overlay
+========================= */
+
+.pd-list-position-absolute {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(100%);
+
+    transition:
+        transform 0.6s ease,
+        opacity 0.5s ease,
+        visibility 0.5s ease;
+}
+
+
+/* Hover Effect */
+
+.pd-list-main:hover .pd-list-position-absolute {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+
+/* =========================
+   Product Content
+========================= */
+
+.pd-list-position-absolute .product-list-card {
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    border-radius: 1rem;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: rgb(228, 228, 228);
 }
 
 
