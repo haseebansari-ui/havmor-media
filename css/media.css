@@ -777,6 +777,12 @@
     .metric-block{
         text-align: center;
     }
+
+    .case-study-link{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
 }
 
 @media screen and (max-width: 579px){
